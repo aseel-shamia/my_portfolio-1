@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio website for a software developer with a dark space-inspired design.">
+    <title>Portfolio | Space Themed Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Barlow:wght@400;500&family=Barlow+Condensed:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Canvas Background Animation -->
+    <canvas id="particlesCanvas"></canvas>
+    
+    <!-- Language Switcher -->
+    <div class="lang-switcher" id="langSwitcher">
+        <button class="lang-btn active" data-lang="en" aria-label="Switch to English">EN</button>
+        <button class="lang-btn" data-lang="ar" aria-label="Switch to Arabic">AR</button>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <div class="logo-circle"></div>
+            </a>
+            <ul class="nav-list">
+                <li class="nav-item">
+                    <a href="#hero" class="nav-link active" data-section="hero">
+                        <span class="nav-index">00</span>
+                        <span class="nav-label" data-i18n="nav.home">HOME</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link" data-section="about">
+                        <span class="nav-index">01</span>
+                        <span class="nav-label" data-i18n="nav.about">ABOUT</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link" data-section="projects">
+                        <span class="nav-index">02</span>
+                        <span class="nav-label" data-i18n="nav.projects">PROJECTS</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link" data-section="skills">
+                        <span class="nav-index">03</span>
+                        <span class="nav-label" data-i18n="nav.skills">SKILLS</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link" data-section="contact">
+                        <span class="nav-index">04</span>
+                        <span class="nav-label" data-i18n="nav.contact">CONTACT</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section hero-section">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <p class="hero-eyebrow" data-i18n="hero.eyebrow">SO, YOU WANT TO WORK WITH</p>
+                <h1 class="hero-title" data-i18n="hero.title">A DEVELOPER</h1>
+                <p class="hero-subtitle" data-i18n="hero.subtitle">Let's build modern web & mobile experiences that feel as infinite as space itself. I'm a full-stack developer who loves clean design, smooth animations, and pixel-perfect code.</p>
+                <div class="hero-meta">
+                    <div class="meta-item">
+                        <span class="meta-value">3+</span>
+                        <span class="meta-label" data-i18n="hero.yearsExperience">YEARS OF EXPERIENCE</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-value">20+</span>
+                        <span class="meta-label" data-i18n="hero.completedProjects">COMPLETED PROJECTS</span>
+                    </div>
+                </div>
+                <a href="#projects" class="circle-button">
+                    <span class="circle-button-label" data-i18n="hero.explore">EXPLORE</span>
+                    <span class="circle-button-sublabel" data-i18n="hero.projects">PROJECTS</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <p class="section-eyebrow" data-i18n="about.eyebrow">01  ABOUT ME</p>
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title" data-i18n="about.title">MOHAMMED ABDO</h2>
+                    <p class="section-subtitle" data-i18n="about.subtitle">Flutter & Web Developer</p>
+                    <div class="about-paragraphs">
+                        <p data-i18n="about.paragraph1">I'm a software developer with a passion for creating elegant solutions to complex problems. With expertise in Flutter, Dart, and modern web technologies, I build cross-platform mobile applications and responsive web experiences that users love.</p>
+                        <p data-i18n="about.paragraph2">My approach combines clean architecture, attention to detail, and a focus on user experience. I specialize in state management, Firebase integration, REST API development, and creating intuitive interfaces that work seamlessly across devices.</p>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <h3 class="card-title" data-i18n="about.quickInfo">QUICK INFO</h3>
+                    <div class="card-items">
+                        <div class="card-item">
+                            <span class="card-label" data-i18n="about.location">Location</span>
+                            <span class="card-value">Palestine</span>
+                        </div>
+                        <div class="card-item">
+                            <span class="card-label" data-i18n="about.languages">Languages</span>
+                            <span class="card-value">Arabic · English</span>
+                        </div>
+                        <div class="card-item">
+                            <span class="card-label" data-i18n="about.focus">Focus</span>
+                            <span class="card-value">Flutter apps, REST APIs, UI/UX</span>
+                        </div>
+                        <div class="card-item">
+                            <span class="card-label" data-i18n="about.availableFor">Available For</span>
+                            <span class="card-value">Freelance & remote work</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <p class="section-eyebrow" data-i18n="skills.eyebrow">02  SKILLS</p>
+            <h2 class="section-title" data-i18n="skills.title">TECH STACK</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <span class="skill-index">01</span>
+                    <h3 class="skill-title" data-i18n="skills.mobile.title">MOBILE & FRONTEND</h3>
+                    <p class="skill-body" data-i18n="skills.mobile.description">Flutter · Dart · State Management (Riverpod, Bloc, Provider) · Responsive Design · Custom Animations · Material & Cupertino Design</p>
+                    <div class="skill-chips">
+                        <span class="chip">Flutter</span>
+                        <span class="chip">Dart</span>
+                        <span class="chip">Riverpod</span>
+                        <span class="chip">Bloc</span>
+                        <span class="chip">Provider</span>
+                        <span class="chip">Animations</span>
+                        <span class="chip">Responsive</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-index">02</span>
+                    <h3 class="skill-title" data-i18n="skills.backend.title">BACKEND & CLOUD</h3>
+                    <p class="skill-body" data-i18n="skills.backend.description">Firebase (Auth, Firestore, Storage, Cloud Functions, FCM) · REST APIs · Node.js basics · Authentication & Authorization · Real-time Data</p>
+                    <div class="skill-chips">
+                        <span class="chip">Firebase</span>
+                        <span class="chip">Firestore</span>
+                        <span class="chip">Auth</span>
+                        <span class="chip">Cloud Functions</span>
+                        <span class="chip">FCM</span>
+                        <span class="chip">REST APIs</span>
+                        <span class="chip">Node.js</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-index">03</span>
+                    <h3 class="skill-title" data-i18n="skills.tools.title">TOOLS & WORKFLOW</h3>
+                    <p class="skill-body" data-i18n="skills.tools.description">Git & GitHub · Figma to Code · Cursor AI · Postman · Clean Architecture · Localization (i18n) · Testing & Debugging</p>
+                    <div class="skill-chips">
+                        <span class="chip">Git</span>
+                        <span class="chip">GitHub</span>
+                        <span class="chip">Figma</span>
+                        <span class="chip">Cursor</span>
+                        <span class="chip">Postman</span>
+                        <span class="chip">i18n</span>
+                        <span class="chip">Testing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="projects-background"></div>
+        <div class="container">
+            <p class="section-eyebrow" data-i18n="projects.eyebrow">03  FEATURED PROJECTS</p>
+            <h2 class="section-title" data-i18n="projects.title">MY WORK</h2>
+            <p class="section-description" data-i18n="projects.description">A selection of projects I've built, showcasing my skills in Flutter development, web applications, and full-stack solutions.</p>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-tab" data-i18n="projects.foodApp.tab">MOBILE APP</span>
+                    </div>
+                    <h3 class="project-title" data-i18n="projects.foodApp.title">Food Delivery App</h3>
+                    <p class="project-subtitle" data-i18n="projects.foodApp.subtitle">Multi-language food ordering platform</p>
+                    <p class="project-body" data-i18n="projects.foodApp.description">A comprehensive Flutter application for food delivery with multi-language support (Arabic & English), dark/light themes, real-time order tracking, and Firebase backend integration. Features include user authentication, cart management, payment processing, and order history.</p>
+                    <div class="project-meta">
+                        <div class="project-meta-item">
+                            <span class="project-meta-label" data-i18n="projects.foodApp.role">ROLE</span>
+                            <span class="project-meta-value" data-i18n="projects.foodApp.roleValue">Full-Stack Developer</span>
+                        </div>
+                        <div class="project-meta-item">
+                            <span class="project-meta-label" data-i18n="projects.foodApp.platform">PLATFORM</span>
+                            <span class="project-meta-value" data-i18n="projects.foodApp.platformValue">Android · iOS</span>
+                        </div>
+                        <div class="project-meta-item">
+                            <span class="project-meta-label" data-i18n="projects.foodApp.stack">STACK</span>
+                            <span class="project-meta-value" data-i18n="projects.foodApp.stackValue">Flutter · Firebase · REST APIs</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/mohammed-abdo-dev/food-delivery-app" class="project-cta" target="_blank" rel="noopener noreferrer" data-i18n="projects.foodApp.cta">VIEW DETAILS</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-tab" data-i18n="projects.studentApp.tab">MOBILE APP</span>
+                    </div>
+                    <h3 class="project-title" data-i18n="projects.studentApp.title">University Student Assistant</h3>
+                    <p class="project-subtitle" data-i18n="projects.studentApp.subtitle">Academic management & helper app</p>
+                    <p class="project-body" data-i18n="projects.studentApp.description">A Flutter mobile application designed to help university students manage their academic life. Features include class schedules, assignment tracking, grade calculator, campus map, and notifications. Built with clean architecture and state management using Riverpod.</p>
+                    <div class="project-meta">
+                        <div class="project-meta-item">
+                            <span class="project-meta-label" data-i18n="projects.studentApp.role">ROLE</span>
+                            <span class="project-meta-value" data-i18n="projects.studentApp.roleValue">Mobile Developer</span>
+                        </div>
+                        <div class="project-meta-item">
+                            <span class="project-meta-label" data-i18n="projects.studentApp.platform">PLATFORM</span>
+                            <span class="project-meta-value" data-i18n="projects.studentApp.platformValue">Android · iOS</span>
+                        </div>
+                        <div class="project-meta-item">
+                            <span class="project-meta-label" data-i18n="projects.studentApp.stack">STACK</span>
+                            <span class="project-meta-value" data-i18n="projects.studentApp.stackValue">Flutter · Riverpod · Firebase</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/mohammed-abdo-dev/student-assistant-app" class="project-cta" target="_blank" rel="noopener noreferrer" data-i18n="projects.studentApp.cta">VIEW CODE</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-tab" data-i18n="projects.dashboard.tab">WEB APP</span>
+                    </div>
+                    <h3 class="project-title" data-i18n="projects.dashboard.title">Admin Dashboard</h3>
+                    <p class="project-subtitle" data-i18n="projects.dashboard.subtitle">Analytics & management panel</p>
+                    <p class="project-body" data-i18n="projects.dashboard.description">A Flutter web dashboard for managing products, orders, and users. Includes data visualization with charts, advanced filtering, pagination, role-based access control, and real-time updates. Built with Flutter Web and Firebase backend.</p>
+                    <div class="project-meta">
+                        <div class="project-meta-item">
+                            <span class="project-meta-label" data-i18n="projects.dashboard.role">ROLE</span>
+                            <span class="project-meta-value" data-i18n="projects.dashboard.roleValue">Full-Stack Developer</span>
+                        </div>
+                        <div class="project-meta-item">
+                            <span class="project-meta-label" data-i18n="projects.dashboard.platform">PLATFORM</span>
+                            <span class="project-meta-value" data-i18n="projects.dashboard.platformValue">Web</span>
+                        </div>
+                        <div class="project-meta-item">
+                            <span class="project-meta-label" data-i18n="projects.dashboard.stack">STACK</span>
+                            <span class="project-meta-value" data-i18n="projects.dashboard.stackValue">Flutter Web · Firebase</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/mohammed-abdo-dev/admin-dashboard" class="project-cta" target="_blank" rel="noopener noreferrer" data-i18n="projects.dashboard.cta">VIEW ON GITHUB</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <p class="section-eyebrow" data-i18n="contact.eyebrow">04  CONTACT</p>
+            <h2 class="section-title" data-i18n="contact.title">LET'S WORK TOGETHER</h2>
+            <p class="section-subtitle" data-i18n="contact.subtitle">Have a project in mind? I'd love to hear about it. Send me a message and I'll respond as soon as possible.</p>
+            <div class="contact-content">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" data-i18n="contact.form.name">Your Name</label>
+                        <input type="text" id="name" name="name" data-i18n-placeholder="contact.form.namePlaceholder" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" data-i18n="contact.form.email">Email</label>
+                        <input type="email" id="email" name="email" data-i18n-placeholder="contact.form.emailPlaceholder" placeholder="your.email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="projectType" data-i18n="contact.form.projectType">Project Type</label>
+                        <select id="projectType" name="projectType">
+                            <option value="" data-i18n="contact.form.projectTypePlaceholder">Select a project type</option>
+                            <option value="Mobile App" data-i18n="contact.form.projectTypes.mobile">Mobile App</option>
+                            <option value="Web App" data-i18n="contact.form.projectTypes.web">Web App</option>
+                            <option value="Landing Page" data-i18n="contact.form.projectTypes.landing">Landing Page</option>
+                            <option value="UI Implementation" data-i18n="contact.form.projectTypes.ui">UI Implementation</option>
+                            <option value="Other" data-i18n="contact.form.projectTypes.other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" data-i18n="contact.form.message">Message</label>
+                        <textarea id="message" name="message" rows="5" data-i18n-placeholder="contact.form.messagePlaceholder" placeholder="Tell me about your project..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button" data-i18n="contact.form.submit">SEND MESSAGE</button>
+                    <div id="formMessage" class="form-message" style="display: none;"></div>
+                </form>
+                <div class="contact-info">
+                    <div class="contact-info-item">
+                        <span class="contact-info-label" data-i18n="contact.info.email">Email</span>
+                        <a href="mailto:dev.mohammed.abdo@gmail.com" class="contact-info-value">dev.mohammed.abdo@gmail.com</a>
+                    </div>
+                    <div class="contact-info-item">
+                        <span class="contact-info-label" data-i18n="contact.info.github">GitHub</span>
+                        <a href="https://github.com/mohammed-abdo-dev" class="contact-info-value" target="_blank" rel="noopener noreferrer">@mohammed-abdo-dev</a>
+                    </div>
+                    <div class="contact-info-item">
+                        <span class="contact-info-label" data-i18n="contact.info.linkedin">LinkedIn</span>
+                        <a href="https://www.linkedin.com/in/mohammed-abdo-dev" class="contact-info-value" target="_blank" rel="noopener noreferrer">Mohammed Abdo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">
+                <span data-i18n="footer.copyright">© {year} Mohammed Abdo</span>
+                <span class="footer-separator"> · </span>
+                <span data-i18n="footer.builtWith">Built with Flutter & web technologies.</span>
+            </p>
+            <div class="footer-links">
+                <a href="https://github.com/mohammed-abdo-dev" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+                <span class="footer-separator"> · </span>
+                <a href="https://www.linkedin.com/in/mohammed-abdo-dev" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

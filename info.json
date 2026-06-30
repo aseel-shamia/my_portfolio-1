@@ -1,0 +1,394 @@
+{
+    "site": {
+      "meta": {
+        "title": "Portfolio | Space Themed Developer",
+        "description": "Personal portfolio website for a software developer with a dark space-inspired design."
+      },
+      "theme": {
+        "colors": {
+          "background": "#020716",
+          "backgroundAlt": "#050b1f",
+          "navBackground": "rgba(3, 10, 24, 0.85)",
+          "primary": "#ffffff",
+          "secondary": "#d0d6f9",
+          "accent": "#ffffff",
+          "muted": "#8890aa",
+          "divider": "rgba(255, 255, 255, 0.12)",
+          "buttonCircle": "#ffffff",
+          "buttonCircleText": "#0b0d17",
+          "tagBackground": "rgba(255, 255, 255, 0.06)"
+        },
+        "typography": {
+          "heroEyebrow": {
+            "fontFamily": "Barlow Condensed, sans-serif",
+            "letterSpacing": "4px",
+            "fontSize": "14px",
+            "textTransform": "uppercase"
+          },
+          "heroTitle": {
+            "fontFamily": "Bellefair, 'Times New Roman', serif",
+            "fontSize": "110px",
+            "fontWeight": 400,
+            "textTransform": "uppercase"
+          },
+          "heroSubtitle": {
+            "fontFamily": "Barlow, sans-serif",
+            "fontSize": "16px",
+            "lineHeight": 1.7
+          },
+          "sectionTitle": {
+            "fontFamily": "Bellefair, 'Times New Roman', serif",
+            "fontSize": "40px",
+            "textTransform": "uppercase"
+          },
+          "body": {
+            "fontFamily": "Barlow, sans-serif",
+            "fontSize": "16px",
+            "lineHeight": 1.7
+          },
+          "nav": {
+            "fontFamily": "Barlow Condensed, sans-serif",
+            "fontSize": "14px",
+            "letterSpacing": "3px",
+            "textTransform": "uppercase"
+          }
+        },
+        "layout": {
+          "maxWidth": "1200px",
+          "sectionPaddingY": "96px",
+          "contentSidePadding": "40px",
+          "navHeight": "88px"
+        },
+        "backgrounds": {
+          "hero": "images/space-earth.jpg",
+          "about": "images/soft-space-noise.png",
+          "projects": "images/planet-mars.jpg",
+          "skills": "images/stars-gradient.png",
+          "contact": "images/space-orbit-lines.png"
+        }
+      },
+      "navigation": {
+        "logo": {
+          "type": "circle",
+          "icon": "simple-compass",
+          "link": "#hero"
+        },
+        "items": [
+          {
+            "id": "home",
+            "index": "00",
+            "label": "HOME",
+            "href": "#hero",
+            "active": true
+          },
+          {
+            "id": "about",
+            "index": "01",
+            "label": "ABOUT",
+            "href": "#about"
+          },
+          {
+            "id": "projects",
+            "index": "02",
+            "label": "PROJECTS",
+            "href": "#projects"
+          },
+          {
+            "id": "skills",
+            "index": "03",
+            "label": "SKILLS",
+            "href": "#skills"
+          },
+          {
+            "id": "contact",
+            "index": "04",
+            "label": "CONTACT",
+            "href": "#contact"
+          }
+        ],
+        "underlineStyle": {
+          "height": "2px",
+          "color": "#ffffff",
+          "activeWidth": "60%"
+        }
+      },
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "fullHeight": true,
+          "align": "center-left",
+          "twoColumns": true,
+          "overlay": "linear-gradient(to right, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.6) 40%, rgba(0,0,0,0.1) 100%)",
+          "content": {
+            "eyebrow_en": "SO, YOU WANT TO WORK WITH",
+            "eyebrow_ar": "هل تريد العمل مع",
+            "title": "A DEVELOPER",
+            "subtitle_en": "Let’s build modern web & mobile experiences that feel as infinite as space itself. I’m a full-stack developer who loves clean design, smooth animations, and pixel-perfect code.",
+            "subtitle_ar": "خلينا نبرمج موقع أو تطبيق بتجربة مستخدم ناعمة وعصرية، مع تصميم داكن مستوحى من الفضاء وكود مرتب ونظيف.",
+            "primaryCircleButton": {
+              "label": "EXPLORE",
+              "subLabel": "PROJECTS",
+              "shape": "circle",
+              "size": 220,
+              "link": "#projects",
+              "hoverEffect": "circle-glow-expand"
+            },
+            "meta": [
+              {
+                "label": "YEARS OF EXPERIENCE",
+                "value": "3+"
+              },
+              {
+                "label": "COMPLETED PROJECTS",
+                "value": "20+"
+              }
+            ]
+          }
+        },
+        {
+          "id": "about",
+          "type": "split",
+          "eyebrow": "01  ABOUT ME",
+          "title": "MOHAMMED ABDO",
+          "subtitle": "Full-Stack Developer · Flutter & Web",
+          "columns": [
+            {
+              "width": "60%",
+              "contentType": "text",
+              "paragraphs": [
+                "I’m a software developer who enjoys building beautiful interfaces with solid architecture underneath. From landing pages and dashboards to full mobile apps, I focus on performance, accessibility, and clean code.",
+                "I work mainly with Flutter, Dart, Firebase, and modern web technologies. I love dark, space-inspired UIs with strong typography — just like this portfolio."
+              ]
+            },
+            {
+              "width": "40%",
+              "contentType": "card",
+              "cardStyle": "glass",
+              "title": "QUICK INFO",
+              "items": [
+                {
+                  "label": "Location",
+                  "value": "Palestine"
+                },
+                {
+                  "label": "Languages",
+                  "value": "Arabic · English"
+                },
+                {
+                  "label": "Focus",
+                  "value": "Flutter apps, REST APIs, UI/UX"
+                },
+                {
+                  "label": "Available For",
+                  "value": "Freelance & remote work"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "skills",
+          "type": "columns",
+          "eyebrow": "02  SKILLS",
+          "title": "TECH STACK",
+          "layout": "three-cards",
+          "cards": [
+            {
+              "index": "01",
+              "title": "MOBILE & FRONTEND",
+              "body": "Flutter · Dart · React basics · Responsive layouts · Animations · Dark / light themes.",
+              "chipList": [
+                "Flutter",
+                "Dart",
+                "ScreenUtil",
+                "Animations"
+              ]
+            },
+            {
+              "index": "02",
+              "title": "BACKEND & CLOUD",
+              "body": "Firebase Auth · Firestore · Cloud Functions basics · REST APIs integration · Authentication flows.",
+              "chipList": [
+                "Firebase",
+                "Firestore",
+                "REST APIs"
+              ]
+            },
+            {
+              "index": "03",
+              "title": "TOOLS & WORKFLOW",
+              "body": "Git & GitHub · Figma to Flutter · Cursor AI · Clean architecture · Localization (AR/EN).",
+              "chipList": [
+                "Git",
+                "Figma",
+                "Cursor",
+                "i18n"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "projects",
+          "type": "carousel",
+          "eyebrow": "03  FEATURED PROJECTS",
+          "title": "PICK YOUR DESTINATION",
+          "description": "A small selection of apps and websites I’ve worked on. Each card can expand to show more details.",
+          "style": {
+            "backgroundImage": "images/planet-mars.jpg",
+            "leftGradient": "rgba(0,0,0,0.85)"
+          },
+          "slides": [
+            {
+              "id": "food-app",
+              "tabLabel": "FOOD APP",
+              "title": "TAMANG FOOD SERVICE",
+              "subtitle": "Multi-language food ordering app",
+              "body": "Flutter application inspired by a Figma UI kit. Supports Arabic & English, dark and light themes, and Firebase backend for products and orders.",
+              "meta": [
+                {
+                  "label": "ROLE",
+                  "value": "Flutter Developer"
+                },
+                {
+                  "label": "PLATFORM",
+                  "value": "Android · iOS"
+                },
+                {
+                  "label": "STACK",
+                  "value": "Flutter · Firebase"
+                }
+              ],
+              "cta": {
+                "label": "VIEW CASE STUDY",
+                "link": "https://github.com/your-username/tamang-food-app"
+              }
+            },
+            {
+              "id": "space-landing",
+              "tabLabel": "LANDING",
+              "title": "SPACE TOURISM LANDING",
+              "subtitle": "Dark, cinematic landing page",
+              "body": "Single-page website with hero animation, numbered navigation, and smooth scrolling. Designed to match a space-tourism concept like the design you see here.",
+              "meta": [
+                {
+                  "label": "ROLE",
+                  "value": "Front-End Developer"
+                },
+                {
+                  "label": "TECH",
+                  "value": "HTML · CSS · JS"
+                }
+              ],
+              "cta": {
+                "label": "LIVE DEMO",
+                "link": "https://your-portfolio-link.com/space-tourism"
+              }
+            },
+            {
+              "id": "admin-dashboard",
+              "tabLabel": "DASHBOARD",
+              "title": "ADMIN DASHBOARD",
+              "subtitle": "Order & analytics dashboard",
+              "body": "Dashboard to manage products, orders, and users. Includes charts, filters, pagination with cursors, and role-based access.",
+              "meta": [
+                {
+                  "label": "ROLE",
+                  "value": "Full-Stack"
+                },
+                {
+                  "label": "STACK",
+                  "value": "Flutter Web · Firebase"
+                }
+              ],
+              "cta": {
+                "label": "VIEW ON GITHUB",
+                "link": "https://github.com/your-username/admin-dashboard"
+              }
+            }
+          ]
+        },
+        {
+          "id": "contact",
+          "type": "two-column",
+          "eyebrow": "04  CONTACT",
+          "title": "LET'S LAUNCH YOUR PROJECT",
+          "subtitle": "Tell me a bit about your idea, and I’ll get back to you with suggestions, timelines, and tech choices.",
+          "columns": [
+            {
+              "width": "55%",
+              "contentType": "form",
+              "fields": [
+                {
+                  "id": "name",
+                  "label": "Your Name",
+                  "type": "text",
+                  "required": true
+                },
+                {
+                  "id": "email",
+                  "label": "Email",
+                  "type": "email",
+                  "required": true
+                },
+                {
+                  "id": "projectType",
+                  "label": "Project Type",
+                  "type": "select",
+                  "options": [
+                    "Mobile App",
+                    "Web App",
+                    "Landing Page",
+                    "UI Implementation",
+                    "Other"
+                  ]
+                },
+                {
+                  "id": "message",
+                  "label": "Message",
+                  "type": "textarea",
+                  "rows": 5,
+                  "required": true
+                }
+              ],
+              "submitButton": {
+                "label": "SEND MESSAGE",
+                "style": "outline-light"
+              }
+            },
+            {
+              "width": "45%",
+              "contentType": "info",
+              "items": [
+                {
+                  "label": "Email",
+                  "value": "dev.mohammed@example.com",
+                  "type": "link",
+                  "href": "mailto:dev.mohammed@example.com"
+                },
+                {
+                  "label": "GitHub",
+                  "value": "@your-username",
+                  "type": "link",
+                  "href": "https://github.com/your-username"
+                },
+                {
+                  "label": "LinkedIn",
+                  "value": "Mohammed Abdo",
+                  "type": "link",
+                  "href": "https://www.linkedin.com/in/your-profile"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "footer",
+          "type": "footer",
+          "text": "© 2025 Mohammed Abdo. Crafted with a little help from the stars.",
+          "scrollTopButton": true
+        }
+      ]
+    }
+  }
+  
