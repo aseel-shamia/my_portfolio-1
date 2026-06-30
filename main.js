@@ -1,3 +1,17 @@
+// EmailJS configuration
+const EMAILJS_CONFIG = {
+    publicKey: '5gC6giMbOAJC8MVYg',
+    serviceId: 'service_1dk6ofn',
+    templateId: 'template_3w2q20v'
+};
+
+function getEmailJS() {
+    if (!window.emailjs) {
+        throw new Error('EmailJS SDK not loaded. Check your internet connection.');
+    }
+    return window.emailjs;
+}
+
 // Particle Network Animation
 class ParticleNetwork {
     constructor(canvas) {
@@ -244,7 +258,9 @@ document.addEventListener('DOMContentLoaded', function() {
         // Real-time validation
         const nameInput = document.getElementById('name');
         const emailInput = document.getElementById('email');
+        const projectTypeInput = document.getElementById('projectType');
         const messageInput = document.getElementById('message');
+        const submitButton = contactForm.querySelector('.submit-button');
         
         function validateEmail(email) {
             const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -271,15 +287,16 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         });
         
-        contactForm.addEventListener('submit', function(e) {
+        contactForm.addEventListener('submit', async function(e) {
             e.preventDefault();
             
-            // Get form values
             const name = nameInput.value.trim();
             const email = emailInput.value.trim();
+            const title = projectTypeInput && projectTypeInput.value.trim()
+                ? projectTypeInput.value.trim()
+                : 'General Inquiry';
             const message = messageInput.value.trim();
             
-            // Validation
             if (!name || !email || !message) {
                 const errorMsg = typeof i18n !== 'undefined' ? i18n.t('contact.form.error') : 'Please fill in all required fields.';
                 showMessage(errorMsg, true);
@@ -292,15 +309,47 @@ document.addEventListener('DOMContentLoaded', function() {
                 return;
             }
             
-            // Simulate form submission
             const successMsg = typeof i18n !== 'undefined' ? i18n.t('contact.form.success') : 'Thank you! Your message has been sent. I\'ll get back to you soon.';
-            showMessage(successMsg, false);
+            const sendErrorMsg = 'Something went wrong while sending your message. Please try again later.';
             
-            // Reset form
-            contactForm.reset();
+            if (submitButton) {
+                submitButton.disabled = true;
+            }
             
-            // Log form data (in production, send to backend)
-            console.log('Form submitted:', { name, email, message });
+            try {
+                const emailjs = getEmailJS();
+                const formTime = document.getElementById('formTime');
+
+                if (projectTypeInput && !projectTypeInput.value.trim()) {
+                    projectTypeInput.value = 'General Inquiry';
+                }
+
+                if (formTime) {
+                    formTime.value = new Date().toLocaleString();
+                }
+
+                await emailjs.sendForm(
+                    EMAILJS_CONFIG.serviceId,
+                    EMAILJS_CONFIG.templateId,
+                    contactForm,
+                    EMAILJS_CONFIG.publicKey
+                );
+                
+                showMessage(successMsg, false);
+                contactForm.reset();
+            } catch (error) {
+                console.error('EmailJS error:', error);
+                const apiMessage = error && (error.text || error.message) ? (error.text || error.message) : '';
+                const details = apiMessage ? ` (${apiMessage})` : '';
+                showMessage(
+                    sendErrorMsg + details + ` [service: ${EMAILJS_CONFIG.serviceId}, template: ${EMAILJS_CONFIG.templateId}]`,
+                    true
+                );
+            } finally {
+                if (submitButton) {
+                    submitButton.disabled = false;
+                }
+            }
         });
     }
 });

@@ -5,8 +5,8 @@ const i18n = {
     translations: {
         en: {
             meta: {
-                title: "Mohammed Abdo | Flutter & Web Developer",
-                description: "Portfolio of Mohammed Abdo, a Flutter and Web developer specializing in mobile apps, web applications, and UI/UX design."
+                title: "Aseel Alshamia | Flutter & Full Stack Developer",
+                description: "Portfolio of Aseel Alshamia, a Flutter & Full Stack Developer specializing in mobile apps, web development, and UI/UX design."
             },
             nav: {
                 home: "HOME",
@@ -18,7 +18,7 @@ const i18n = {
             hero: {
                 eyebrow: "SO, YOU WANT TO WORK WITH",
                 title: "A DEVELOPER",
-                subtitle: "I'm Mohammed Abdo, a Flutter & Web developer passionate about crafting beautiful, performant mobile and web applications. Let's build something amazing together.",
+                subtitle: "I'm Aseel Alshamia, a passionate Flutter & Full Stack Developer specializing in mobile applications and modern web development with a strong focus on clean UI and great user experience.",
                 explore: "EXPLORE",
                 projects: "PROJECTS",
                 yearsExperience: "YEARS OF EXPERIENCE",
@@ -26,10 +26,10 @@ const i18n = {
             },
             about: {
                 eyebrow: "01  ABOUT ME",
-                title: "MOHAMMED ABDO",
-                subtitle: "Flutter & Web Developer",
-                paragraph1: "I'm a software developer with a passion for creating elegant solutions to complex problems. With expertise in Flutter, Dart, and modern web technologies, I build cross-platform mobile applications and responsive web experiences that users love.",
-                paragraph2: "My approach combines clean architecture, attention to detail, and a focus on user experience. I specialize in state management, Firebase integration, REST API development, and creating intuitive interfaces that work seamlessly across devices.",
+                title: "ASEEL ALSHAMIA",
+                subtitle: "Flutter & Full Stack Developer",
+                paragraph1: "I am a passionate software developer specializing in Flutter and modern web development. I have experience building mobile applications and responsive websites with a strong focus on clean UI and great user experience.",
+                paragraph2: "I enjoy creating scalable applications, integrating Firebase services, and working with REST APIs while continuously learning new technologies.",
                 quickInfo: "QUICK INFO",
                 location: "Location",
                 languages: "Languages",
@@ -41,26 +41,26 @@ const i18n = {
                 title: "TECH STACK",
                 mobile: {
                     title: "MOBILE & FRONTEND",
-                    description: "Flutter · Dart · State Management (Riverpod, Bloc, Provider) · Responsive Design · Custom Animations · Material & Cupertino Design"
+                    description: "Flutter · Dart · State Management (Provider, Bloc) · Kotlin · Responsive Design · UI/UX Design · Problem Solving · Teamwork"
                 },
                 backend: {
                     title: "BACKEND & CLOUD",
-                    description: "Firebase (Auth, Firestore, Storage, Cloud Functions, FCM) · REST APIs · Node.js basics · Authentication & Authorization · Real-time Data"
+                    description: "Firebase (Authentication, Firestore, Storage, FCM) · REST API Integration · HTML5 · CSS3 · JavaScript · Responsive Web Development"
                 },
                 tools: {
                     title: "TOOLS & WORKFLOW",
-                    description: "Git & GitHub · Figma to Code · Cursor AI · Postman · Clean Architecture · Localization (i18n) · Testing & Debugging"
+                    description: "Visual Studio Code · Android Studio · Firebase Console · Postman · Cursor AI · GitHub Copilot · Figma · Git & GitHub"
                 }
             },
             projects: {
                 eyebrow: "03  FEATURED PROJECTS",
                 title: "MY WORK",
-                description: "A selection of projects I've built, showcasing my skills in Flutter development, web applications, and full-stack solutions.",
+                description: "A selection of projects I've built, showcasing my skills in Flutter mobile development, Firebase integration, and responsive web development.",
                 foodApp: {
                     tab: "MOBILE APP",
-                    title: "Food Delivery App",
-                    subtitle: "Multi-language food ordering platform",
-                    description: "A comprehensive Flutter application for food delivery with multi-language support (Arabic & English), dark/light themes, real-time order tracking, and Firebase backend integration. Features include user authentication, cart management, payment processing, and order history.",
+                    title: "Restaurant Mobile Application",
+                    subtitle: "Modern restaurant app with Firebase",
+                    description: "Developed a modern restaurant application using Flutter and Firebase with food categories, authentication, responsive design, and a user-friendly interface.",
                     role: "ROLE",
                     roleValue: "Full-Stack Developer",
                     platform: "PLATFORM",
@@ -71,35 +71,35 @@ const i18n = {
                 },
                 studentApp: {
                     tab: "MOBILE APP",
-                    title: "University Student Assistant",
-                    subtitle: "Academic management & helper app",
-                    description: "A Flutter mobile application designed to help university students manage their academic life. Features include class schedules, assignment tracking, grade calculator, campus map, and notifications. Built with clean architecture and state management using Riverpod.",
+                    title: "University Student Application",
+                    subtitle: "Academic task management app",
+                    description: "A mobile application that helps students manage academic tasks and daily activities.",
                     role: "ROLE",
                     roleValue: "Mobile Developer",
                     platform: "PLATFORM",
                     platformValue: "Android · iOS",
                     stack: "STACK",
-                    stackValue: "Flutter · Riverpod · Firebase",
+                    stackValue: "Flutter · Firebase",
                     cta: "VIEW CODE"
                 },
                 dashboard: {
                     tab: "WEB APP",
-                    title: "Admin Dashboard",
-                    subtitle: "Analytics & management panel",
-                    description: "A Flutter web dashboard for managing products, orders, and users. Includes data visualization with charts, advanced filtering, pagination, role-based access control, and real-time updates. Built with Flutter Web and Firebase backend.",
+                    title: "Portfolio Website",
+                    subtitle: "Responsive personal portfolio",
+                    description: "A responsive personal portfolio website showcasing my projects, skills, and experience.",
                     role: "ROLE",
-                    roleValue: "Full-Stack Developer",
+                    roleValue: "Full Stack Developer",
                     platform: "PLATFORM",
                     platformValue: "Web",
                     stack: "STACK",
-                    stackValue: "Flutter Web · Firebase",
-                    cta: "VIEW ON GITHUB"
+                    stackValue: "HTML · CSS · JavaScript",
+                    cta: "VIEW DETAILS"
                 }
             },
             contact: {
                 eyebrow: "04  CONTACT",
                 title: "LET'S WORK TOGETHER",
-                subtitle: "Have a project in mind? I'd love to hear about it. Send me a message and I'll respond as soon as possible.",
+                subtitle: "Available for freelance and remote work. Have a project in mind? I'd love to hear about it. Send me a message and I'll respond as soon as possible.",
                 form: {
                     name: "Your Name",
                     namePlaceholder: "Enter your name",
@@ -122,19 +122,19 @@ const i18n = {
                 },
                 info: {
                     email: "Email",
-                    github: "GitHub",
-                    linkedin: "LinkedIn"
+                    phone: "Phone",
+                    location: "Location"
                 }
             },
             footer: {
-                copyright: "© {year} Mohammed Abdo",
+                copyright: "© {year} Aseel Alshamia",
                 builtWith: "Built with Flutter & web technologies."
             }
         },
         ar: {
             meta: {
-                title: "محمد عبده | مطور Flutter و Web",
-                description: "معرض أعمال محمد عبده، مطور Flutter و Web متخصص في تطبيقات الهاتف المحمول وتطبيقات الويب وتصميم واجهات المستخدم."
+                title: "أسيل الشامية | مطورة Flutter و Full Stack",
+                description: "معرض أعمال أسيل الشامية، مطورة Flutter و Full Stack متخصصة في تطبيقات الجوال وتطوير الويب وتصميم واجهات المستخدم."
             },
             nav: {
                 home: "الرئيسية",
@@ -145,8 +145,8 @@ const i18n = {
             },
             hero: {
                 eyebrow: "هل تريد العمل مع",
-                title: "مطور",
-                subtitle: "أنا محمد عبده، مطور Flutter و Web شغوف بإنشاء تطبيقات جوال وويب جميلة وعالية الأداء. دعنا نبني شيئاً رائعاً معاً.",
+                title: "مطورة",
+                subtitle: "أنا أسيل الشامية، مطورة Flutter و Full Stack شغوفة بتطوير تطبيقات الجوال والويب الحديثة مع تركيز قوي على واجهات المستخدم النظيفة وتجربة مستخدم رائعة.",
                 explore: "استكشف",
                 projects: "المشاريع",
                 yearsExperience: "سنوات من الخبرة",
@@ -154,43 +154,43 @@ const i18n = {
             },
             about: {
                 eyebrow: "01  عني",
-                title: "محمد عبده",
-                subtitle: "مطور Flutter و Web",
-                paragraph1: "أنا مطور برمجيات شغوف بإنشاء حلول أنيقة للمشاكل المعقدة. مع خبرة في Flutter و Dart وتقنيات الويب الحديثة، أبني تطبيقات جوال متعددة المنصات وتجارب ويب متجاوبة يحبها المستخدمون.",
-                paragraph2: "نهجي يجمع بين البنية النظيفة والاهتمام بالتفاصيل والتركيز على تجربة المستخدم. أتخصص في إدارة الحالة، تكامل Firebase، تطوير REST APIs، وإنشاء واجهات بديهية تعمل بسلاسة عبر الأجهزة.",
+                title: "أسيل الشامية",
+                subtitle: "مطورة Flutter و Full Stack",
+                paragraph1: "أنا مطورة برمجيات شغوفة متخصصة في Flutter وتطوير الويب الحديث. لدي خبرة في بناء تطبيقات الجوال ومواقع الويب المتجاوبة مع تركيز قوي على واجهات المستخدم النظيفة وتجربة مستخدم رائعة.",
+                paragraph2: "أستمتع بإنشاء تطبيقات قابلة للتوسع، وتكامل خدمات Firebase، والعمل مع REST APIs مع التعلم المستمر للتقنيات الجديدة.",
                 quickInfo: "معلومات سريعة",
                 location: "الموقع",
                 languages: "اللغات",
                 focus: "التركيز",
-                availableFor: "متاح لـ"
+                availableFor: "متاحة لـ"
             },
             skills: {
                 eyebrow: "02  المهارات",
                 title: "التقنيات",
                 mobile: {
                     title: "الجوال والواجهة الأمامية",
-                    description: "Flutter · Dart · إدارة الحالة (Riverpod, Bloc, Provider) · التصميم المتجاوب · الرسوم المتحركة المخصصة · Material & Cupertino Design"
+                    description: "Flutter · Dart · إدارة الحالة (Provider, Bloc) · Kotlin · التصميم المتجاوب · تصميم UI/UX · حل المشكلات · العمل الجماعي"
                 },
                 backend: {
                     title: "الخلفية والسحابة",
-                    description: "Firebase (Auth, Firestore, Storage, Cloud Functions, FCM) · REST APIs · أساسيات Node.js · المصادقة والتفويض · البيانات الفورية"
+                    description: "Firebase (المصادقة، Firestore، التخزين، FCM) · تكامل REST API · HTML5 · CSS3 · JavaScript · تطوير الويب المتجاوب"
                 },
                 tools: {
                     title: "الأدوات وسير العمل",
-                    description: "Git & GitHub · Figma إلى الكود · Cursor AI · Postman · البنية النظيفة · التوطين (i18n) · الاختبار والتصحيح"
+                    description: "Visual Studio Code · Android Studio · Firebase Console · Postman · Cursor AI · GitHub Copilot · Figma · Git & GitHub"
                 }
             },
             projects: {
                 eyebrow: "03  المشاريع المميزة",
                 title: "أعمالي",
-                description: "مجموعة من المشاريع التي قمت ببنائها، تعرض مهاراتي في تطوير Flutter وتطبيقات الويب والحلول الكاملة.",
+                description: "مجموعة من المشاريع التي قمت ببنائها، تعرض مهاراتي في تطوير Flutter للجوال، تكامل Firebase، وتطوير الويب المتجاوب.",
                 foodApp: {
                     tab: "تطبيق جوال",
-                    title: "تطبيق توصيل الطعام",
-                    subtitle: "منصة طلب طعام متعددة اللغات",
-                    description: "تطبيق Flutter شامل لتوصيل الطعام مع دعم متعدد اللغات (العربية والإنجليزية)، ثيمات داكنة/فاتحة، تتبع الطلبات الفوري، وتكامل Firebase. يتضمن المصادقة، إدارة السلة، معالجة الدفع، وسجل الطلبات.",
+                    title: "تطبيق مطعم للجوال",
+                    subtitle: "تطبيق مطعم حديث مع Firebase",
+                    description: "طورت تطبيق مطعم حديث باستخدام Flutter و Firebase مع فئات الطعام، المصادقة، التصميم المتجاوب، وواجهة سهلة الاستخدام.",
                     role: "الدور",
-                    roleValue: "مطور Full-Stack",
+                    roleValue: "مطورة Full-Stack",
                     platform: "المنصة",
                     platformValue: "Android · iOS",
                     stack: "التقنيات",
@@ -199,35 +199,35 @@ const i18n = {
                 },
                 studentApp: {
                     tab: "تطبيق جوال",
-                    title: "مساعد الطالب الجامعي",
-                    subtitle: "تطبيق إدارة أكاديمية",
-                    description: "تطبيق Flutter مصمم لمساعدة طلاب الجامعة في إدارة حياتهم الأكاديمية. يتضمن جداول الحصص، تتبع الواجبات، حاسبة الدرجات، خريطة الحرم الجامعي، والإشعارات. مبني ببنية نظيفة وإدارة حالة باستخدام Riverpod.",
+                    title: "تطبيق الطالب الجامعي",
+                    subtitle: "تطبيق إدارة المهام الأكاديمية",
+                    description: "تطبيق جوال يساعد الطلاب على إدارة المهام الأكاديمية والأنشطة اليومية.",
                     role: "الدور",
-                    roleValue: "مطور جوال",
+                    roleValue: "مطورة جوال",
                     platform: "المنصة",
                     platformValue: "Android · iOS",
                     stack: "التقنيات",
-                    stackValue: "Flutter · Riverpod · Firebase",
+                    stackValue: "Flutter · Firebase",
                     cta: "عرض الكود"
                 },
                 dashboard: {
                     tab: "تطبيق ويب",
-                    title: "لوحة تحكم الإدارة",
-                    subtitle: "لوحة تحليلات وإدارة",
-                    description: "لوحة تحكم Flutter Web لإدارة المنتجات والطلبات والمستخدمين. تتضمن تصور البيانات بالمخططات، فلترة متقدمة، ترقيم الصفحات، التحكم بالوصول حسب الدور، والتحديثات الفورية. مبني بـ Flutter Web و Firebase.",
+                    title: "موقع Portfolio",
+                    subtitle: "معرض أعمال شخصي متجاوب",
+                    description: "موقع portfolio شخصي متجاوب يعرض مشاريعي ومهاراتي وخبراتي.",
                     role: "الدور",
-                    roleValue: "مطور Full-Stack",
+                    roleValue: "مطورة Full Stack",
                     platform: "المنصة",
                     platformValue: "الويب",
                     stack: "التقنيات",
-                    stackValue: "Flutter Web · Firebase",
-                    cta: "عرض على GitHub"
+                    stackValue: "HTML · CSS · JavaScript",
+                    cta: "عرض التفاصيل"
                 }
             },
             contact: {
                 eyebrow: "04  اتصل",
                 title: "دعنا نعمل معاً",
-                subtitle: "لديك مشروع في ذهنك؟ أحب أن أسمع عنه. أرسل لي رسالة وسأرد في أقرب وقت ممكن.",
+                subtitle: "متاحة للعمل الحر والعمل عن بُعد. لديك مشروع في ذهنك؟ أحب أن أسمع عنه. أرسلي لي رسالة وسأرد في أقرب وقت ممكن.",
                 form: {
                     name: "اسمك",
                     namePlaceholder: "أدخل اسمك",
@@ -250,12 +250,12 @@ const i18n = {
                 },
                 info: {
                     email: "البريد الإلكتروني",
-                    github: "GitHub",
-                    linkedin: "LinkedIn"
+                    phone: "الهاتف",
+                    location: "الموقع"
                 }
             },
             footer: {
-                copyright: "© {year} محمد عبده",
+                copyright: "© {year} أسيل الشامية",
                 builtWith: "مبني بـ Flutter وتقنيات الويب."
             }
         }
